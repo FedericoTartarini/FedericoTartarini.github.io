@@ -20,6 +20,8 @@ an award) — check whether it should also change here, by comparing against
 `tools[]`) and the `roles`/`grants`/`awards` sections. Update this site's
 docs by hand; there's no generation step.
 
-Periodically, ask Claude to diff this site's `docs/` against
-`career/about-me/facts.json` for drift or missing entries (e.g. a tool with a
-`docs/tools/*.md` page but no matching `facts.json` entry, or vice versa).
+To find drift, run `uv run python check_website.py` in `career/about-me`. It
+lists where this site's `docs/` and `facts.json` differ (a tool with no page, a
+grant amount, an award, the dates of a role, a course code) and changes
+nothing. Each difference is then fixed by hand, here or in `facts.json`. An
+entry that should stay off this site carries `"in_website": false` there.

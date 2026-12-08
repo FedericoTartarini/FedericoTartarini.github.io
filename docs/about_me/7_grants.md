@@ -13,7 +13,7 @@ A selection of research grants and funding awarded. For brevity, only major or c
   - Prestigious interdisciplinary fellowship to foster research on heat, health, and sustainability.
 
 - **MELCO Project, Mitsubishi Electric**
-  - 2025 (Co-Investigator)
+  - 2025 and 2026, AUD 100,000 and AUD 134,460 (Co-Investigator)
   - Industry partnership project; research on advanced building energy and comfort solutions.
 
 - **Ignition Grant, The University of Sydney**

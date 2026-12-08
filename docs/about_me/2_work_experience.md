@@ -127,7 +127,7 @@ _Jun 2019 - Oct 2022_
 ## Associate Research Fellow
 **SBRC, University of Wollongong**  
 _Wollongong, AU_  
-_Jun 2017 - Jun 2019_
+_Jun 2017 - Apr 2019_
 
 - Industrial research projects: Company: Daikin Australia. Developed smart controllers and IoT sensors for Daikin.
 - International Energy Agency Energy in Buildings and Communities (IEA EBC) Annex 69: Represented the SBRC in the IEA EBC Annex 69 "Strategy and practice of adaptive thermal comfort in low energy buildings".
