@@ -30,6 +30,14 @@ _Jun 2024 - Present_
 - DESC9200 Introduction to Architectural Science: Lecturer, tutor, and student assessment and consultation.
 - BAEN1012: Lecturer, tutor, and student assessment.
 - MARC5300: Lecturer, tutor, and student assessment.
+- BPSD5050: Tutor and student assessment.
+
+## Guest Lecturer
+**University of Sydney**  
+_Sydney, AU_  
+_May 2024_
+
+- Guest lecture at the School of Architecture, Design and Planning.
 
 ## Guest Lecturer
 **University of Sydney**  
